@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:padding="12dp"
+    android:background="@drawable/input_field_background"
+    android:layout_marginBottom="8dp">
+
+    <TextView
+        android:id="@+id/allergenName"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="Milk"
+        android:textSize="16sp"
+        android:textColor="@color/white"
+        android:layout_marginStart="12dp"/>
+
+    <TextView
+        android:id="@+id/severityBadge"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="High"
+        android:textSize="12sp"
+        android:textColor="@color/white"
+        android:background="@drawable/severity_badge"
+        android:padding="6dp"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"/>
+</LinearLayout>
